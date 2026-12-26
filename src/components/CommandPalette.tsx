@@ -88,7 +88,7 @@ export function CommandPalette({ open, onClose, theme, onToggleTheme }: CommandP
       run: () => {
         const a = document.createElement('a');
         a.href = PROFILE.resumePdfUrl;
-        a.download = 'Harish_Thiyagarajan_Resume.pdf';
+        a.download = 'HarishT_Resume.pdf';
         a.click();
         onClose();
       },

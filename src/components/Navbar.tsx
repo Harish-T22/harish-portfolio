@@ -102,7 +102,7 @@ export function Navbar({ theme, onToggleTheme, showGrid, onToggleGrid, onOpenCom
 
           <a
             href={PROFILE.resumePdfUrl}
-            download="Harish_Thiyagarajan_Resume.pdf"
+            download="HarishT_Resume.pdf"
             className="hidden items-center gap-1.5 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-500 px-3.5 py-2 text-xs font-semibold text-white shadow-md shadow-emerald-500/20 transition-transform hover:scale-[1.03] sm:inline-flex"
           >
             <Download className="h-3.5 w-3.5" />
@@ -151,7 +151,7 @@ export function Navbar({ theme, onToggleTheme, showGrid, onToggleGrid, onOpenCom
               </button>
               <a
                 href={PROFILE.resumePdfUrl}
-                download="Harish_Thiyagarajan_Resume.pdf"
+                download="HarishT_Resume.pdf"
                 className="flex flex-1 items-center justify-center gap-1.5 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-500 py-2 text-xs font-semibold text-white"
               >
                 <Download className="h-3.5 w-3.5" />

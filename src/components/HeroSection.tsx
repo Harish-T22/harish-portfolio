@@ -153,7 +153,7 @@ export function HeroSection({ theme }: HeroSectionProps) {
               whileHover={{ scale: 1.03, y: -2 }}
               whileTap={{ scale: 0.98 }}
               href={PROFILE.resumePdfUrl}
-              download="Harish_Thiyagarajan_Resume.pdf"
+              download="HarishT_Resume.pdf"
               className="glass-card tile-interactive inline-flex items-center gap-2 rounded-2xl px-5 py-3.5 text-sm font-semibold text-[var(--text-main)]"
             >
               <Download className="h-4 w-4 text-[var(--accent-emerald)]" />

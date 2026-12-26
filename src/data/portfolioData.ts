@@ -57,7 +57,7 @@ export const PROFILE = {
   location: 'Chennai, India',
   availability: 'Open to New Freelance Projects',
   email: 'cseharisht@gmail.com',
-  resumePdfUrl: '/Harish_Thiyagarajan_Resume.pdf',
+  resumePdfUrl: '/HarishT_Resume.pdf',
   primaryPortrait: '/images/harish-portrait.jpg',
   casualPortrait: '/images/harish-casual.jpg',
   rotatingRoles: [
